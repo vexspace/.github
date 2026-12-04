@@ -9,3 +9,4 @@ VexSpace는 개인 개발자 Vex가 운영하는 작은 공간입니다.
 
 <a href="https://vexspace.github.io/calit/"><picture><source media="(prefers-color-scheme: dark)" srcset="calit-dark.svg"><img src="calit.svg" alt="Calit — 앱을 열지 않아도 오늘 일정이 보이게 (Android · macOS)" width="100%"></picture></a><br>
 <a href="https://vexspace.github.io/pagemark/"><picture><source media="(prefers-color-scheme: dark)" srcset="pagemark-dark.svg"><img src="pagemark.svg" alt="Pagemark — 마크다운을 책처럼 한 장씩 넘겨 읽기 (Android · macOS)" width="100%"></picture></a><br>
+<a href="https://vexspace.github.io/self-effect/"><picture><source media="(prefers-color-scheme: dark)" srcset="self-effect-dark.svg"><img src="self-effect.svg" alt="SelfEffect — 사진 한 장으로 직접 만드는 무빙포스터 (Web)" width="100%"></picture></a><br>
